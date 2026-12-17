@@ -1,20 +1,24 @@
-# Asghar Hosseini
+<h1 align="center">Hello <img src="https://github.com/souvikguria98/souvikguria98/blob/master/Hi.gif" width="30"> </h1>
 
-I build native Android apps with Kotlin and Jetpack Compose. My work includes Android messaging at iGap, modular app architecture, and interfaces for Persian-speaking users. I also build messaging backends and developer tools.
+### :smiley_cat: This is Asghar Hosseini
 
-## Current focus
 
-- Offline-first Android apps, background media downloads, and reusable Compose components.
-- Real-time messaging backends with Kotlin, Spring Boot, gRPC, PostgreSQL, Redis, and Kafka.
-- Right-to-left interfaces and a developer news reader in Persian.
+### i currently working at iGapMessenger at Android .
 
-## Selected public projects
+## By the way here are some of my statistics 🚀
+![AkuraDiary's github stats](https://github-readme-stats.vercel.app/api?username=asgharhosseini&show_icons=true&theme=tokyonight)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=asgharhosseini&theme=tokyonight" alt="mystreak"/>
+![AkuraDiary's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=asgharhosseini&theme=tokyonight&layout=compact)
 
-| Project | What it does |
-| --- | --- |
-| [VajehyabFarsi](https://github.com/asgharhosseini/VajehyabFarsi) | Android app for looking up Persian words across dictionaries. |
-| [Foodlover](https://github.com/asgharhosseini/Foodlover) | Android learning project using Kotlin, Room, Hilt, and Jetpack Navigation. |
-| [Compose Meditation UI](https://github.com/asgharhosseini/ComposeMeditationUi) | Meditation app interface built with Jetpack Compose. |
-| [Speech to Text](https://github.com/asgharhosseini/speech-to-text) | Python command-line tool that transcribes local audio files with faster-whisper. |
+🌱 I’m currently learning Android Development
 
-[LinkedIn](https://linkedin.com/in/asgharhosseini) · [Instagram](https://instagram.com/_asgharhosseini)
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+
+## Contact me : 
+📫 [![Gmail Badge](https://img.shields.io/badge/-asgharhosseini.v@gmail.com-blue?style=flat-roundedrectangle&logo=Gmail&logoColor=white&link=mailto:asgharhosseini.v@gmail.com)](asthiseta@gmail.com)
+[![Instagram Badge](https://img.shields.io/badge/-Instagram-e4405f?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/_asgharhosseini)
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/asgharhosseini)
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=asgharhosseini)
+
+<h6 align="center">Made with ❤️ by Me</h6>
